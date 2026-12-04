@@ -1,0 +1,4 @@
+metric_name,amber_limit,red_breach_limit,escalation_owner
+PORTFOLIO_AVG_PD,0.035,0.045,Portfolio Risk Management
+SECTOR_CONCENTRATION_PCT,0.18,0.22,Credit Risk Coverage
+STRESSED_EL_RATIO,0.03,0.04,CCAR Risk Controllers

@@ -1,0 +1,484 @@
+exception_id,run_date,trade_id,break_category,variance_usd,sla_severity,escalation_team,status
+1,2026-12-02,TRD-D1-005745,Duplicate GL Booking,314386.58,High,Product Control,OPEN
+2,2026-12-02,TRD-D1-014827,Duplicate GL Booking,347199.51,High,Product Control,OPEN
+3,2026-12-02,TRD-D1-007192,Duplicate GL Booking,91245.8,High,Product Control,OPEN
+4,2026-12-02,TRD-D1-012165,Duplicate GL Booking,436472.8,High,Product Control,OPEN
+5,2026-12-02,TRD-D1-004127,Duplicate GL Booking,797308.06,High,Product Control,OPEN
+6,2026-12-02,TRD-D1-016829,Duplicate GL Booking,163166.44,High,Product Control,OPEN
+7,2026-12-02,TRD-D1-018264,Duplicate GL Booking,257886.88,High,Product Control,OPEN
+8,2026-12-02,TRD-D1-015461,Duplicate GL Booking,29689.35,High,Product Control,OPEN
+9,2026-12-02,TRD-D1-008663,Duplicate GL Booking,107349.88,High,Product Control,OPEN
+10,2026-12-02,TRD-D1-018921,Duplicate GL Booking,155611.92,High,Product Control,OPEN
+11,2026-12-02,TRD-D1-017382,Duplicate GL Booking,96728.03,High,Product Control,OPEN
+12,2026-12-02,TRD-D1-007616,Duplicate GL Booking,594576.35,High,Product Control,OPEN
+13,2026-12-02,TRD-D1-014433,Duplicate GL Booking,207311.4,High,Product Control,OPEN
+14,2026-12-02,TRD-D1-007090,Duplicate GL Booking,547523.93,High,Product Control,OPEN
+15,2026-12-02,TRD-D1-014775,Duplicate GL Booking,288659.81,High,Product Control,OPEN
+16,2026-12-02,TRD-D1-012253,Duplicate GL Booking,138517.91,High,Product Control,OPEN
+17,2026-12-02,TRD-D1-016800,Duplicate GL Booking,222050.82,High,Product Control,OPEN
+18,2026-12-02,TRD-D1-016365,Duplicate GL Booking,793447.29,High,Product Control,OPEN
+19,2026-12-02,TRD-D1-007997,Duplicate GL Booking,559273.33,High,Product Control,OPEN
+20,2026-12-02,TRD-D1-007644,Duplicate GL Booking,268965.36,High,Product Control,OPEN
+21,2026-12-02,TRD-D1-000995,Duplicate GL Booking,367244.36,High,Product Control,OPEN
+22,2026-12-02,TRD-D1-012279,Duplicate GL Booking,598315.55,High,Product Control,OPEN
+23,2026-12-02,TRD-D1-016315,Duplicate GL Booking,72192.14,High,Product Control,OPEN
+24,2026-12-02,TRD-D1-000442,Duplicate GL Booking,290721.42,High,Product Control,OPEN
+25,2026-12-02,TRD-D1-011513,Duplicate GL Booking,481091.97,High,Product Control,OPEN
+26,2026-12-02,TRD-D1-000601,Duplicate GL Booking,193153.63,High,Product Control,OPEN
+27,2026-12-02,TRD-D1-017584,Duplicate GL Booking,55114.87,High,Product Control,OPEN
+28,2026-12-02,TRD-D1-006758,Duplicate GL Booking,156371.29,High,Product Control,OPEN
+29,2026-12-02,TRD-D1-018123,Duplicate GL Booking,53433.31,High,Product Control,OPEN
+30,2026-12-02,TRD-D1-015552,Duplicate GL Booking,41049.63,High,Product Control,OPEN
+31,2026-12-03,TRD-D2-005741,Duplicate GL Booking,97768.4,High,Product Control,OPEN
+32,2026-12-03,TRD-D2-014833,Duplicate GL Booking,475001.58,High,Product Control,OPEN
+33,2026-12-03,TRD-D2-007186,Duplicate GL Booking,121148.56,High,Product Control,OPEN
+34,2026-12-03,TRD-D2-012166,Duplicate GL Booking,266590.04,High,Product Control,OPEN
+35,2026-12-03,TRD-D2-004127,Duplicate GL Booking,262155.15,High,Product Control,OPEN
+36,2026-12-03,TRD-D2-016832,Duplicate GL Booking,48437.32,High,Product Control,OPEN
+37,2026-12-03,TRD-D2-018264,Duplicate GL Booking,142995.97,High,Product Control,OPEN
+38,2026-12-03,TRD-D2-015467,Duplicate GL Booking,166164.33,High,Product Control,OPEN
+39,2026-12-03,TRD-D2-008660,Duplicate GL Booking,59312.95,High,Product Control,OPEN
+40,2026-12-03,TRD-D2-018919,Duplicate GL Booking,163226.82,High,Product Control,OPEN
+41,2026-12-03,TRD-D2-017383,Duplicate GL Booking,348608.91,High,Product Control,OPEN
+42,2026-12-03,TRD-D2-007611,Duplicate GL Booking,53674.99,High,Product Control,OPEN
+43,2026-12-03,TRD-D2-014437,Duplicate GL Booking,421704.95,High,Product Control,OPEN
+44,2026-12-03,TRD-D2-007085,Duplicate GL Booking,399407.6,High,Product Control,OPEN
+45,2026-12-03,TRD-D2-014780,Duplicate GL Booking,177492.94,High,Product Control,OPEN
+46,2026-12-03,TRD-D2-012254,Duplicate GL Booking,196420.16,High,Product Control,OPEN
+47,2026-12-03,TRD-D2-016803,Duplicate GL Booking,308956.31,High,Product Control,OPEN
+48,2026-12-03,TRD-D2-016368,Duplicate GL Booking,435858.46,High,Product Control,OPEN
+49,2026-12-03,TRD-D2-007992,Duplicate GL Booking,411778.1,High,Product Control,OPEN
+50,2026-12-03,TRD-D2-007639,Duplicate GL Booking,21786.64,High,Product Control,OPEN
+51,2026-12-03,TRD-D2-000993,Duplicate GL Booking,75899.55,High,Product Control,OPEN
+52,2026-12-03,TRD-D2-012280,Duplicate GL Booking,767859.96,High,Product Control,OPEN
+53,2026-12-03,TRD-D2-016318,Duplicate GL Booking,54315.07,High,Product Control,OPEN
+54,2026-12-03,TRD-D2-000441,Duplicate GL Booking,95219.79,High,Product Control,OPEN
+55,2026-12-03,TRD-D2-011511,Duplicate GL Booking,310055.26,High,Product Control,OPEN
+56,2026-12-03,TRD-D2-000600,Duplicate GL Booking,703258.94,High,Product Control,OPEN
+57,2026-12-03,TRD-D2-017583,Duplicate GL Booking,112933.66,High,Product Control,OPEN
+58,2026-12-03,TRD-D2-006753,Duplicate GL Booking,196818.57,High,Product Control,OPEN
+59,2026-12-03,TRD-D2-018122,Duplicate GL Booking,272510.12,High,Product Control,OPEN
+60,2026-12-03,TRD-D2-015558,Duplicate GL Booking,346760.85,High,Product Control,OPEN
+61,2026-12-02,TRD-D1-000241,Missing in GL,309214.02,Critical,Middle Office,OPEN
+62,2026-12-02,TRD-D1-000630,Missing in GL,203763.28,Critical,Middle Office,OPEN
+63,2026-12-02,TRD-D1-000772,Missing in GL,76651.76,Critical,Middle Office,OPEN
+64,2026-12-02,TRD-D1-001121,Missing in GL,69373.32,Critical,Middle Office,OPEN
+65,2026-12-02,TRD-D1-001533,Missing in GL,201127.6,Critical,Middle Office,OPEN
+66,2026-12-02,TRD-D1-001910,Missing in GL,175028.32,Critical,Middle Office,OPEN
+67,2026-12-02,TRD-D1-002437,Missing in GL,44978.7,Critical,Middle Office,OPEN
+68,2026-12-02,TRD-D1-002650,Missing in GL,599001.39,Critical,Middle Office,OPEN
+69,2026-12-02,TRD-D1-002873,Missing in GL,102138.59,Critical,Middle Office,OPEN
+70,2026-12-02,TRD-D1-004163,Missing in GL,279438.7,Critical,Middle Office,OPEN
+71,2026-12-02,TRD-D1-004764,Missing in GL,252859.33,Critical,Middle Office,OPEN
+72,2026-12-02,TRD-D1-005188,Missing in GL,129011.73,Critical,Middle Office,OPEN
+73,2026-12-02,TRD-D1-005354,Missing in GL,213829.53,Critical,Middle Office,OPEN
+74,2026-12-02,TRD-D1-005367,Missing in GL,261337.85,Critical,Middle Office,OPEN
+75,2026-12-02,TRD-D1-005406,Missing in GL,140859.27,Critical,Middle Office,OPEN
+76,2026-12-02,TRD-D1-005792,Missing in GL,428417.47,Critical,Middle Office,OPEN
+77,2026-12-02,TRD-D1-005910,Missing in GL,153118.67,Critical,Middle Office,OPEN
+78,2026-12-02,TRD-D1-006188,Missing in GL,424144.6,Critical,Middle Office,OPEN
+79,2026-12-02,TRD-D1-006616,Missing in GL,120909.51,Critical,Middle Office,OPEN
+80,2026-12-02,TRD-D1-006839,Missing in GL,53649.4,Critical,Middle Office,OPEN
+81,2026-12-02,TRD-D1-006949,Missing in GL,105402.41,Critical,Middle Office,OPEN
+82,2026-12-02,TRD-D1-007114,Missing in GL,296982.99,Critical,Middle Office,OPEN
+83,2026-12-02,TRD-D1-007346,Missing in GL,70114.46,Critical,Middle Office,OPEN
+84,2026-12-02,TRD-D1-008461,Missing in GL,568663.74,Critical,Middle Office,OPEN
+85,2026-12-02,TRD-D1-008987,Missing in GL,76067.21,Critical,Middle Office,OPEN
+86,2026-12-02,TRD-D1-009165,Missing in GL,113790.97,Critical,Middle Office,OPEN
+87,2026-12-02,TRD-D1-009203,Missing in GL,96604.65,Critical,Middle Office,OPEN
+88,2026-12-02,TRD-D1-009207,Missing in GL,224133.6,Critical,Middle Office,OPEN
+89,2026-12-02,TRD-D1-009271,Missing in GL,613083.95,Critical,Middle Office,OPEN
+90,2026-12-02,TRD-D1-009452,Missing in GL,222339.76,Critical,Middle Office,OPEN
+91,2026-12-02,TRD-D1-009846,Missing in GL,458901.73,Critical,Middle Office,OPEN
+92,2026-12-02,TRD-D1-010235,Missing in GL,134370.81,Critical,Middle Office,OPEN
+93,2026-12-02,TRD-D1-010436,Missing in GL,1071941.51,Critical,Middle Office,OPEN
+94,2026-12-02,TRD-D1-010949,Missing in GL,391114.45,Critical,Middle Office,OPEN
+95,2026-12-02,TRD-D1-011272,Missing in GL,560645.14,Critical,Middle Office,OPEN
+96,2026-12-02,TRD-D1-011358,Missing in GL,106756.99,Critical,Middle Office,OPEN
+97,2026-12-02,TRD-D1-011600,Missing in GL,1173131.27,Critical,Middle Office,OPEN
+98,2026-12-02,TRD-D1-011625,Missing in GL,233850.5,Critical,Middle Office,OPEN
+99,2026-12-02,TRD-D1-012486,Missing in GL,25805.28,Critical,Middle Office,OPEN
+100,2026-12-02,TRD-D1-013401,Missing in GL,291035.92,Critical,Middle Office,OPEN
+101,2026-12-02,TRD-D1-013811,Missing in GL,257536.05,Critical,Middle Office,OPEN
+102,2026-12-02,TRD-D1-013914,Missing in GL,399977.67,Critical,Middle Office,OPEN
+103,2026-12-02,TRD-D1-014051,Missing in GL,193339.25,Critical,Middle Office,OPEN
+104,2026-12-02,TRD-D1-014151,Missing in GL,42402.18,Critical,Middle Office,OPEN
+105,2026-12-02,TRD-D1-014429,Missing in GL,146058.21,Critical,Middle Office,OPEN
+106,2026-12-02,TRD-D1-015166,Missing in GL,152537.87,Critical,Middle Office,OPEN
+107,2026-12-02,TRD-D1-015358,Missing in GL,234030.57,Critical,Middle Office,OPEN
+108,2026-12-02,TRD-D1-015754,Missing in GL,51102.27,Critical,Middle Office,OPEN
+109,2026-12-02,TRD-D1-015846,Missing in GL,170102.04,Critical,Middle Office,OPEN
+110,2026-12-02,TRD-D1-016008,Missing in GL,206543.46,Critical,Middle Office,OPEN
+111,2026-12-02,TRD-D1-016022,Missing in GL,107611.11,Critical,Middle Office,OPEN
+112,2026-12-02,TRD-D1-016761,Missing in GL,116166.65,Critical,Middle Office,OPEN
+113,2026-12-02,TRD-D1-016806,Missing in GL,103477.98,Critical,Middle Office,OPEN
+114,2026-12-02,TRD-D1-016970,Missing in GL,835207.66,Critical,Middle Office,OPEN
+115,2026-12-02,TRD-D1-017344,Missing in GL,382235.88,Critical,Middle Office,OPEN
+116,2026-12-02,TRD-D1-017436,Missing in GL,328316.86,Critical,Middle Office,OPEN
+117,2026-12-02,TRD-D1-017480,Missing in GL,170104.0,Critical,Middle Office,OPEN
+118,2026-12-02,TRD-D1-017923,Missing in GL,28961.28,Critical,Middle Office,OPEN
+119,2026-12-02,TRD-D1-018339,Missing in GL,54909.55,Critical,Middle Office,OPEN
+120,2026-12-02,TRD-D1-018469,Missing in GL,265011.35,Critical,Middle Office,OPEN
+121,2026-12-02,TRD-D1-018486,Missing in GL,100195.81,Critical,Middle Office,OPEN
+122,2026-12-02,TRD-D1-018585,Missing in GL,614910.46,Critical,Middle Office,OPEN
+123,2026-12-02,TRD-D1-018789,Missing in GL,101995.25,Critical,Middle Office,OPEN
+124,2026-12-02,TRD-D1-019185,Missing in GL,166853.28,Critical,Middle Office,OPEN
+125,2026-12-02,TRD-D1-019447,Missing in GL,153507.19,Critical,Middle Office,OPEN
+126,2026-12-03,TRD-D2-000622,Missing in GL,664850.33,Critical,Middle Office,OPEN
+127,2026-12-03,TRD-D2-001598,Missing in GL,130126.48,Critical,Middle Office,OPEN
+128,2026-12-03,TRD-D2-001769,Missing in GL,135434.82,Critical,Middle Office,OPEN
+129,2026-12-03,TRD-D2-002488,Missing in GL,49206.58,Critical,Middle Office,OPEN
+130,2026-12-03,TRD-D2-002820,Missing in GL,204790.03,Critical,Middle Office,OPEN
+131,2026-12-03,TRD-D2-002917,Missing in GL,350501.24,Critical,Middle Office,OPEN
+132,2026-12-03,TRD-D2-003011,Missing in GL,161122.74,Critical,Middle Office,OPEN
+133,2026-12-03,TRD-D2-003583,Missing in GL,119558.37,Critical,Middle Office,OPEN
+134,2026-12-03,TRD-D2-003824,Missing in GL,111758.46,Critical,Middle Office,OPEN
+135,2026-12-03,TRD-D2-004567,Missing in GL,48267.35,Critical,Middle Office,OPEN
+136,2026-12-03,TRD-D2-005337,Missing in GL,369951.11,Critical,Middle Office,OPEN
+137,2026-12-03,TRD-D2-005853,Missing in GL,118241.31,Critical,Middle Office,OPEN
+138,2026-12-03,TRD-D2-006034,Missing in GL,172683.84,Critical,Middle Office,OPEN
+139,2026-12-03,TRD-D2-006391,Missing in GL,191889.76,Critical,Middle Office,OPEN
+140,2026-12-03,TRD-D2-006944,Missing in GL,57983.27,Critical,Middle Office,OPEN
+141,2026-12-03,TRD-D2-007035,Missing in GL,37660.61,Critical,Middle Office,OPEN
+142,2026-12-03,TRD-D2-007467,Missing in GL,480439.55,Critical,Middle Office,OPEN
+143,2026-12-03,TRD-D2-007481,Missing in GL,148575.61,Critical,Middle Office,OPEN
+144,2026-12-03,TRD-D2-008170,Missing in GL,135393.29,Critical,Middle Office,OPEN
+145,2026-12-03,TRD-D2-008243,Missing in GL,984743.48,Critical,Middle Office,OPEN
+146,2026-12-03,TRD-D2-008532,Missing in GL,56030.3,Critical,Middle Office,OPEN
+147,2026-12-03,TRD-D2-008952,Missing in GL,92547.71,Critical,Middle Office,OPEN
+148,2026-12-03,TRD-D2-008965,Missing in GL,33552.39,Critical,Middle Office,OPEN
+149,2026-12-03,TRD-D2-009758,Missing in GL,550284.69,Critical,Middle Office,OPEN
+150,2026-12-03,TRD-D2-009894,Missing in GL,500032.37,Critical,Middle Office,OPEN
+151,2026-12-03,TRD-D2-009915,Missing in GL,105657.66,Critical,Middle Office,OPEN
+152,2026-12-03,TRD-D2-009957,Missing in GL,120544.37,Critical,Middle Office,OPEN
+153,2026-12-03,TRD-D2-009966,Missing in GL,768546.11,Critical,Middle Office,OPEN
+154,2026-12-03,TRD-D2-010309,Missing in GL,43817.17,Critical,Middle Office,OPEN
+155,2026-12-03,TRD-D2-010679,Missing in GL,101122.21,Critical,Middle Office,OPEN
+156,2026-12-03,TRD-D2-011055,Missing in GL,552954.44,Critical,Middle Office,OPEN
+157,2026-12-03,TRD-D2-011270,Missing in GL,454640.61,Critical,Middle Office,OPEN
+158,2026-12-03,TRD-D2-011355,Missing in GL,107150.09,Critical,Middle Office,OPEN
+159,2026-12-03,TRD-D2-011467,Missing in GL,39001.42,Critical,Middle Office,OPEN
+160,2026-12-03,TRD-D2-011743,Missing in GL,128362.12,Critical,Middle Office,OPEN
+161,2026-12-03,TRD-D2-011856,Missing in GL,199875.33,Critical,Middle Office,OPEN
+162,2026-12-03,TRD-D2-011892,Missing in GL,862366.74,Critical,Middle Office,OPEN
+163,2026-12-03,TRD-D2-011935,Missing in GL,282159.44,Critical,Middle Office,OPEN
+164,2026-12-03,TRD-D2-012163,Missing in GL,118965.47,Critical,Middle Office,OPEN
+165,2026-12-03,TRD-D2-012336,Missing in GL,171380.23,Critical,Middle Office,OPEN
+166,2026-12-03,TRD-D2-012464,Missing in GL,128150.62,Critical,Middle Office,OPEN
+167,2026-12-03,TRD-D2-012509,Missing in GL,246063.8,Critical,Middle Office,OPEN
+168,2026-12-03,TRD-D2-012552,Missing in GL,110893.68,Critical,Middle Office,OPEN
+169,2026-12-03,TRD-D2-012596,Missing in GL,306785.55,Critical,Middle Office,OPEN
+170,2026-12-03,TRD-D2-013146,Missing in GL,123988.13,Critical,Middle Office,OPEN
+171,2026-12-03,TRD-D2-013627,Missing in GL,159645.8,Critical,Middle Office,OPEN
+172,2026-12-03,TRD-D2-013807,Missing in GL,335786.82,Critical,Middle Office,OPEN
+173,2026-12-03,TRD-D2-014040,Missing in GL,164293.8,Critical,Middle Office,OPEN
+174,2026-12-03,TRD-D2-014175,Missing in GL,195478.93,Critical,Middle Office,OPEN
+175,2026-12-03,TRD-D2-014767,Missing in GL,147470.13,Critical,Middle Office,OPEN
+176,2026-12-03,TRD-D2-014792,Missing in GL,53693.06,Critical,Middle Office,OPEN
+177,2026-12-03,TRD-D2-015045,Missing in GL,153516.48,Critical,Middle Office,OPEN
+178,2026-12-03,TRD-D2-015257,Missing in GL,125939.07,Critical,Middle Office,OPEN
+179,2026-12-03,TRD-D2-016132,Missing in GL,996128.99,Critical,Middle Office,OPEN
+180,2026-12-03,TRD-D2-016467,Missing in GL,195917.94,Critical,Middle Office,OPEN
+181,2026-12-03,TRD-D2-016814,Missing in GL,402801.49,Critical,Middle Office,OPEN
+182,2026-12-03,TRD-D2-017691,Missing in GL,162448.9,Critical,Middle Office,OPEN
+183,2026-12-03,TRD-D2-018200,Missing in GL,278324.72,Critical,Middle Office,OPEN
+184,2026-12-03,TRD-D2-018319,Missing in GL,216057.4,Critical,Middle Office,OPEN
+185,2026-12-03,TRD-D2-018720,Missing in GL,154078.3,Critical,Middle Office,OPEN
+186,2026-12-03,TRD-D2-018842,Missing in GL,150904.27,Critical,Middle Office,OPEN
+187,2026-12-03,TRD-D2-019081,Missing in GL,797820.89,Critical,Middle Office,OPEN
+188,2026-12-03,TRD-D2-019217,Missing in GL,222025.91,Critical,Middle Office,OPEN
+189,2026-12-03,TRD-D2-019417,Missing in GL,484003.67,Critical,Middle Office,OPEN
+190,2026-12-03,TRD-D2-019663,Missing in GL,43581.34,Critical,Middle Office,OPEN
+191,2026-12-02,TRD-D1-000531,Amount Mismatch,19399.56,High,Finance Controllers,OPEN
+192,2026-12-02,TRD-D1-000860,Amount Mismatch,10170.66,High,Finance Controllers,OPEN
+193,2026-12-02,TRD-D1-000879,Amount Mismatch,20704.04,High,Finance Controllers,OPEN
+194,2026-12-02,TRD-D1-001061,Amount Mismatch,14284.99,High,Finance Controllers,OPEN
+195,2026-12-02,TRD-D1-001088,Amount Mismatch,26244.74,High,Finance Controllers,OPEN
+196,2026-12-02,TRD-D1-001110,Amount Mismatch,43226.41,High,Finance Controllers,OPEN
+197,2026-12-02,TRD-D1-001149,Amount Mismatch,25308.28,High,Finance Controllers,OPEN
+198,2026-12-02,TRD-D1-001200,Amount Mismatch,18876.55,High,Finance Controllers,OPEN
+199,2026-12-02,TRD-D1-001520,Amount Mismatch,26206.7,High,Finance Controllers,OPEN
+200,2026-12-02,TRD-D1-001529,Amount Mismatch,7879.89,High,Finance Controllers,OPEN
+201,2026-12-02,TRD-D1-001627,Amount Mismatch,33474.19,High,Finance Controllers,OPEN
+202,2026-12-02,TRD-D1-001679,Amount Mismatch,26016.7,High,Finance Controllers,OPEN
+203,2026-12-02,TRD-D1-002194,Amount Mismatch,7722.33,High,Finance Controllers,OPEN
+204,2026-12-02,TRD-D1-002270,Amount Mismatch,5889.88,High,Finance Controllers,OPEN
+205,2026-12-02,TRD-D1-002464,Amount Mismatch,10138.94,High,Finance Controllers,OPEN
+206,2026-12-02,TRD-D1-002666,Amount Mismatch,20311.73,High,Finance Controllers,OPEN
+207,2026-12-02,TRD-D1-002815,Amount Mismatch,13919.96,High,Finance Controllers,OPEN
+208,2026-12-02,TRD-D1-002846,Amount Mismatch,9553.25,High,Finance Controllers,OPEN
+209,2026-12-02,TRD-D1-003632,Amount Mismatch,7268.11,High,Finance Controllers,OPEN
+210,2026-12-02,TRD-D1-003930,Amount Mismatch,15595.4,High,Finance Controllers,OPEN
+211,2026-12-02,TRD-D1-004065,Amount Mismatch,10769.21,High,Finance Controllers,OPEN
+212,2026-12-02,TRD-D1-004325,Amount Mismatch,31343.17,High,Finance Controllers,OPEN
+213,2026-12-02,TRD-D1-004489,Amount Mismatch,6546.52,High,Finance Controllers,OPEN
+214,2026-12-02,TRD-D1-004687,Amount Mismatch,8760.37,High,Finance Controllers,OPEN
+215,2026-12-02,TRD-D1-004961,Amount Mismatch,41506.58,High,Finance Controllers,OPEN
+216,2026-12-02,TRD-D1-005053,Amount Mismatch,7551.86,High,Finance Controllers,OPEN
+217,2026-12-02,TRD-D1-005108,Amount Mismatch,24211.58,High,Finance Controllers,OPEN
+218,2026-12-02,TRD-D1-005588,Amount Mismatch,3111.87,High,Finance Controllers,OPEN
+219,2026-12-02,TRD-D1-005648,Amount Mismatch,64403.7,High,Finance Controllers,OPEN
+220,2026-12-02,TRD-D1-005748,Amount Mismatch,9083.86,High,Finance Controllers,OPEN
+221,2026-12-02,TRD-D1-005855,Amount Mismatch,9246.94,High,Finance Controllers,OPEN
+222,2026-12-02,TRD-D1-006022,Amount Mismatch,14223.33,High,Finance Controllers,OPEN
+223,2026-12-02,TRD-D1-006168,Amount Mismatch,12627.34,High,Finance Controllers,OPEN
+224,2026-12-02,TRD-D1-006521,Amount Mismatch,7935.88,High,Finance Controllers,OPEN
+225,2026-12-02,TRD-D1-006966,Amount Mismatch,11144.82,High,Finance Controllers,OPEN
+226,2026-12-02,TRD-D1-007064,Amount Mismatch,20583.53,High,Finance Controllers,OPEN
+227,2026-12-02,TRD-D1-007213,Amount Mismatch,82652.25,High,Finance Controllers,OPEN
+228,2026-12-02,TRD-D1-007361,Amount Mismatch,25118.22,High,Finance Controllers,OPEN
+229,2026-12-02,TRD-D1-007702,Amount Mismatch,3050.52,High,Finance Controllers,OPEN
+230,2026-12-02,TRD-D1-008025,Amount Mismatch,14155.03,High,Finance Controllers,OPEN
+231,2026-12-02,TRD-D1-008680,Amount Mismatch,48689.87,High,Finance Controllers,OPEN
+232,2026-12-02,TRD-D1-008758,Amount Mismatch,9146.13,High,Finance Controllers,OPEN
+233,2026-12-02,TRD-D1-008914,Amount Mismatch,28799.16,High,Finance Controllers,OPEN
+234,2026-12-02,TRD-D1-008955,Amount Mismatch,7223.47,High,Finance Controllers,OPEN
+235,2026-12-02,TRD-D1-009625,Amount Mismatch,14486.42,High,Finance Controllers,OPEN
+236,2026-12-02,TRD-D1-009812,Amount Mismatch,7437.06,High,Finance Controllers,OPEN
+237,2026-12-02,TRD-D1-010119,Amount Mismatch,11480.84,High,Finance Controllers,OPEN
+238,2026-12-02,TRD-D1-010343,Amount Mismatch,17146.39,High,Finance Controllers,OPEN
+239,2026-12-02,TRD-D1-010481,Amount Mismatch,11277.82,High,Finance Controllers,OPEN
+240,2026-12-02,TRD-D1-011027,Amount Mismatch,21760.5,High,Finance Controllers,OPEN
+241,2026-12-02,TRD-D1-011264,Amount Mismatch,77494.51,High,Finance Controllers,OPEN
+242,2026-12-02,TRD-D1-011487,Amount Mismatch,28530.74,High,Finance Controllers,OPEN
+243,2026-12-02,TRD-D1-011528,Amount Mismatch,44999.69,High,Finance Controllers,OPEN
+244,2026-12-02,TRD-D1-011719,Amount Mismatch,16165.71,High,Finance Controllers,OPEN
+245,2026-12-02,TRD-D1-011933,Amount Mismatch,11454.55,High,Finance Controllers,OPEN
+246,2026-12-02,TRD-D1-012208,Amount Mismatch,57315.64,High,Finance Controllers,OPEN
+247,2026-12-02,TRD-D1-012209,Amount Mismatch,38792.32,High,Finance Controllers,OPEN
+248,2026-12-02,TRD-D1-012295,Amount Mismatch,12100.14,High,Finance Controllers,OPEN
+249,2026-12-02,TRD-D1-012506,Amount Mismatch,8543.95,High,Finance Controllers,OPEN
+250,2026-12-02,TRD-D1-012819,Amount Mismatch,14885.44,High,Finance Controllers,OPEN
+251,2026-12-02,TRD-D1-013025,Amount Mismatch,4990.25,High,Finance Controllers,OPEN
+252,2026-12-02,TRD-D1-013084,Amount Mismatch,21607.65,High,Finance Controllers,OPEN
+253,2026-12-02,TRD-D1-013215,Amount Mismatch,84530.27,High,Finance Controllers,OPEN
+254,2026-12-02,TRD-D1-013310,Amount Mismatch,9047.45,High,Finance Controllers,OPEN
+255,2026-12-02,TRD-D1-013486,Amount Mismatch,5916.14,High,Finance Controllers,OPEN
+256,2026-12-02,TRD-D1-014023,Amount Mismatch,38627.26,High,Finance Controllers,OPEN
+257,2026-12-02,TRD-D1-014028,Amount Mismatch,14936.88,High,Finance Controllers,OPEN
+258,2026-12-02,TRD-D1-014145,Amount Mismatch,26205.05,High,Finance Controllers,OPEN
+259,2026-12-02,TRD-D1-014475,Amount Mismatch,16614.69,High,Finance Controllers,OPEN
+260,2026-12-02,TRD-D1-014740,Amount Mismatch,14065.2,High,Finance Controllers,OPEN
+261,2026-12-02,TRD-D1-014866,Amount Mismatch,6155.34,High,Finance Controllers,OPEN
+262,2026-12-02,TRD-D1-014986,Amount Mismatch,63797.22,High,Finance Controllers,OPEN
+263,2026-12-02,TRD-D1-015294,Amount Mismatch,15297.33,High,Finance Controllers,OPEN
+264,2026-12-02,TRD-D1-015503,Amount Mismatch,18991.3,High,Finance Controllers,OPEN
+265,2026-12-02,TRD-D1-015822,Amount Mismatch,11016.76,High,Finance Controllers,OPEN
+266,2026-12-02,TRD-D1-015984,Amount Mismatch,4173.04,High,Finance Controllers,OPEN
+267,2026-12-02,TRD-D1-016017,Amount Mismatch,43826.0,High,Finance Controllers,OPEN
+268,2026-12-02,TRD-D1-016051,Amount Mismatch,20900.17,High,Finance Controllers,OPEN
+269,2026-12-02,TRD-D1-016225,Amount Mismatch,3005.78,High,Finance Controllers,OPEN
+270,2026-12-02,TRD-D1-016302,Amount Mismatch,27907.71,High,Finance Controllers,OPEN
+271,2026-12-02,TRD-D1-016695,Amount Mismatch,33552.29,High,Finance Controllers,OPEN
+272,2026-12-02,TRD-D1-017195,Amount Mismatch,26681.98,High,Finance Controllers,OPEN
+273,2026-12-02,TRD-D1-017476,Amount Mismatch,54750.67,High,Finance Controllers,OPEN
+274,2026-12-02,TRD-D1-017588,Amount Mismatch,38618.94,High,Finance Controllers,OPEN
+275,2026-12-02,TRD-D1-017918,Amount Mismatch,17582.07,High,Finance Controllers,OPEN
+276,2026-12-02,TRD-D1-018070,Amount Mismatch,6793.46,High,Finance Controllers,OPEN
+277,2026-12-02,TRD-D1-018554,Amount Mismatch,10296.4,High,Finance Controllers,OPEN
+278,2026-12-02,TRD-D1-018790,Amount Mismatch,85629.47,High,Finance Controllers,OPEN
+279,2026-12-02,TRD-D1-018811,Amount Mismatch,126854.18,High,Finance Controllers,OPEN
+280,2026-12-02,TRD-D1-019941,Amount Mismatch,10147.68,High,Finance Controllers,OPEN
+281,2026-12-03,TRD-D2-000548,Amount Mismatch,26955.45,High,Finance Controllers,OPEN
+282,2026-12-03,TRD-D2-000688,Amount Mismatch,22877.07,High,Finance Controllers,OPEN
+283,2026-12-03,TRD-D2-000888,Amount Mismatch,13279.99,High,Finance Controllers,OPEN
+284,2026-12-03,TRD-D2-001300,Amount Mismatch,10007.56,High,Finance Controllers,OPEN
+285,2026-12-03,TRD-D2-001334,Amount Mismatch,11162.46,High,Finance Controllers,OPEN
+286,2026-12-03,TRD-D2-001492,Amount Mismatch,11305.78,High,Finance Controllers,OPEN
+287,2026-12-03,TRD-D2-001900,Amount Mismatch,18445.53,High,Finance Controllers,OPEN
+288,2026-12-03,TRD-D2-002139,Amount Mismatch,15534.21,High,Finance Controllers,OPEN
+289,2026-12-03,TRD-D2-002598,Amount Mismatch,25688.4,High,Finance Controllers,OPEN
+290,2026-12-03,TRD-D2-002845,Amount Mismatch,57234.38,High,Finance Controllers,OPEN
+291,2026-12-03,TRD-D2-003026,Amount Mismatch,10250.55,High,Finance Controllers,OPEN
+292,2026-12-03,TRD-D2-003190,Amount Mismatch,18253.32,High,Finance Controllers,OPEN
+293,2026-12-03,TRD-D2-003428,Amount Mismatch,11657.21,High,Finance Controllers,OPEN
+294,2026-12-03,TRD-D2-003530,Amount Mismatch,9991.95,High,Finance Controllers,OPEN
+295,2026-12-03,TRD-D2-003577,Amount Mismatch,47874.44,High,Finance Controllers,OPEN
+296,2026-12-03,TRD-D2-003657,Amount Mismatch,18722.65,High,Finance Controllers,OPEN
+297,2026-12-03,TRD-D2-003748,Amount Mismatch,21661.21,High,Finance Controllers,OPEN
+298,2026-12-03,TRD-D2-003767,Amount Mismatch,26917.96,High,Finance Controllers,OPEN
+299,2026-12-03,TRD-D2-003934,Amount Mismatch,5142.73,High,Finance Controllers,OPEN
+300,2026-12-03,TRD-D2-004067,Amount Mismatch,105511.73,High,Finance Controllers,OPEN
+301,2026-12-03,TRD-D2-004610,Amount Mismatch,19514.43,High,Finance Controllers,OPEN
+302,2026-12-03,TRD-D2-004715,Amount Mismatch,32040.82,High,Finance Controllers,OPEN
+303,2026-12-03,TRD-D2-004716,Amount Mismatch,16418.38,High,Finance Controllers,OPEN
+304,2026-12-03,TRD-D2-004741,Amount Mismatch,22596.35,High,Finance Controllers,OPEN
+305,2026-12-03,TRD-D2-004875,Amount Mismatch,10758.68,High,Finance Controllers,OPEN
+306,2026-12-03,TRD-D2-004939,Amount Mismatch,7165.78,High,Finance Controllers,OPEN
+307,2026-12-03,TRD-D2-005246,Amount Mismatch,9373.22,High,Finance Controllers,OPEN
+308,2026-12-03,TRD-D2-005747,Amount Mismatch,38138.47,High,Finance Controllers,OPEN
+309,2026-12-03,TRD-D2-005757,Amount Mismatch,3963.44,High,Finance Controllers,OPEN
+310,2026-12-03,TRD-D2-005902,Amount Mismatch,45148.1,High,Finance Controllers,OPEN
+311,2026-12-03,TRD-D2-006224,Amount Mismatch,54521.09,High,Finance Controllers,OPEN
+312,2026-12-03,TRD-D2-007047,Amount Mismatch,30954.19,High,Finance Controllers,OPEN
+313,2026-12-03,TRD-D2-007078,Amount Mismatch,10014.74,High,Finance Controllers,OPEN
+314,2026-12-03,TRD-D2-007324,Amount Mismatch,10002.84,High,Finance Controllers,OPEN
+315,2026-12-03,TRD-D2-007536,Amount Mismatch,13159.07,High,Finance Controllers,OPEN
+316,2026-12-03,TRD-D2-007585,Amount Mismatch,8425.9,High,Finance Controllers,OPEN
+317,2026-12-03,TRD-D2-007588,Amount Mismatch,1571.75,High,Finance Controllers,OPEN
+318,2026-12-03,TRD-D2-007861,Amount Mismatch,11715.89,High,Finance Controllers,OPEN
+319,2026-12-03,TRD-D2-007989,Amount Mismatch,1955.05,High,Finance Controllers,OPEN
+320,2026-12-03,TRD-D2-008027,Amount Mismatch,5689.65,High,Finance Controllers,OPEN
+321,2026-12-03,TRD-D2-008046,Amount Mismatch,6030.61,High,Finance Controllers,OPEN
+322,2026-12-03,TRD-D2-008178,Amount Mismatch,18979.56,High,Finance Controllers,OPEN
+323,2026-12-03,TRD-D2-008320,Amount Mismatch,14936.8,High,Finance Controllers,OPEN
+324,2026-12-03,TRD-D2-008381,Amount Mismatch,28952.51,High,Finance Controllers,OPEN
+325,2026-12-03,TRD-D2-008401,Amount Mismatch,16307.51,High,Finance Controllers,OPEN
+326,2026-12-03,TRD-D2-008414,Amount Mismatch,7527.07,High,Finance Controllers,OPEN
+327,2026-12-03,TRD-D2-008447,Amount Mismatch,8160.47,High,Finance Controllers,OPEN
+328,2026-12-03,TRD-D2-009352,Amount Mismatch,10792.01,High,Finance Controllers,OPEN
+329,2026-12-03,TRD-D2-009651,Amount Mismatch,56869.15,High,Finance Controllers,OPEN
+330,2026-12-03,TRD-D2-010600,Amount Mismatch,6329.88,High,Finance Controllers,OPEN
+331,2026-12-03,TRD-D2-010697,Amount Mismatch,9337.66,High,Finance Controllers,OPEN
+332,2026-12-03,TRD-D2-010951,Amount Mismatch,6446.29,High,Finance Controllers,OPEN
+333,2026-12-03,TRD-D2-011057,Amount Mismatch,3491.36,High,Finance Controllers,OPEN
+334,2026-12-03,TRD-D2-011182,Amount Mismatch,33631.95,High,Finance Controllers,OPEN
+335,2026-12-03,TRD-D2-011190,Amount Mismatch,4677.31,High,Finance Controllers,OPEN
+336,2026-12-03,TRD-D2-011600,Amount Mismatch,8243.77,High,Finance Controllers,OPEN
+337,2026-12-03,TRD-D2-011868,Amount Mismatch,32903.92,High,Finance Controllers,OPEN
+338,2026-12-03,TRD-D2-011880,Amount Mismatch,23092.43,High,Finance Controllers,OPEN
+339,2026-12-03,TRD-D2-011981,Amount Mismatch,11110.01,High,Finance Controllers,OPEN
+340,2026-12-03,TRD-D2-012034,Amount Mismatch,68153.14,High,Finance Controllers,OPEN
+341,2026-12-03,TRD-D2-012228,Amount Mismatch,6380.33,High,Finance Controllers,OPEN
+342,2026-12-03,TRD-D2-012420,Amount Mismatch,8558.88,High,Finance Controllers,OPEN
+343,2026-12-03,TRD-D2-012423,Amount Mismatch,11267.04,High,Finance Controllers,OPEN
+344,2026-12-03,TRD-D2-012622,Amount Mismatch,19933.28,High,Finance Controllers,OPEN
+345,2026-12-03,TRD-D2-012687,Amount Mismatch,15110.63,High,Finance Controllers,OPEN
+346,2026-12-03,TRD-D2-012832,Amount Mismatch,10488.81,High,Finance Controllers,OPEN
+347,2026-12-03,TRD-D2-013400,Amount Mismatch,22397.31,High,Finance Controllers,OPEN
+348,2026-12-03,TRD-D2-013845,Amount Mismatch,18318.52,High,Finance Controllers,OPEN
+349,2026-12-03,TRD-D2-014130,Amount Mismatch,88740.46,High,Finance Controllers,OPEN
+350,2026-12-03,TRD-D2-014438,Amount Mismatch,22860.92,High,Finance Controllers,OPEN
+351,2026-12-03,TRD-D2-014974,Amount Mismatch,16592.58,High,Finance Controllers,OPEN
+352,2026-12-03,TRD-D2-015084,Amount Mismatch,52873.5,High,Finance Controllers,OPEN
+353,2026-12-03,TRD-D2-015880,Amount Mismatch,17732.86,High,Finance Controllers,OPEN
+354,2026-12-03,TRD-D2-016552,Amount Mismatch,15434.44,High,Finance Controllers,OPEN
+355,2026-12-03,TRD-D2-016792,Amount Mismatch,48422.3,High,Finance Controllers,OPEN
+356,2026-12-03,TRD-D2-016937,Amount Mismatch,27195.86,High,Finance Controllers,OPEN
+357,2026-12-03,TRD-D2-017333,Amount Mismatch,110104.75,High,Finance Controllers,OPEN
+358,2026-12-03,TRD-D2-017700,Amount Mismatch,5822.2,High,Finance Controllers,OPEN
+359,2026-12-03,TRD-D2-018152,Amount Mismatch,8085.82,High,Finance Controllers,OPEN
+360,2026-12-03,TRD-D2-018325,Amount Mismatch,13841.11,High,Finance Controllers,OPEN
+361,2026-12-03,TRD-D2-018503,Amount Mismatch,32822.58,High,Finance Controllers,OPEN
+362,2026-12-03,TRD-D2-018831,Amount Mismatch,25440.11,High,Finance Controllers,OPEN
+363,2026-12-03,TRD-D2-018890,Amount Mismatch,17409.11,High,Finance Controllers,OPEN
+364,2026-12-03,TRD-D2-019033,Amount Mismatch,7308.14,High,Finance Controllers,OPEN
+365,2026-12-03,TRD-D2-019148,Amount Mismatch,53069.54,High,Finance Controllers,OPEN
+366,2026-12-03,TRD-D2-019362,Amount Mismatch,44364.6,High,Finance Controllers,OPEN
+367,2026-12-03,TRD-D2-019506,Amount Mismatch,26505.28,High,Finance Controllers,OPEN
+368,2026-12-03,TRD-D2-019580,Amount Mismatch,20326.02,High,Finance Controllers,OPEN
+369,2026-12-03,TRD-D2-019597,Amount Mismatch,4225.11,High,Finance Controllers,OPEN
+370,2026-12-03,TRD-D2-019806,Amount Mismatch,11831.48,High,Finance Controllers,OPEN
+371,2026-12-02,TRD-D1-000530,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+372,2026-12-02,TRD-D1-000598,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+373,2026-12-02,TRD-D1-000822,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+374,2026-12-02,TRD-D1-001221,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+375,2026-12-02,TRD-D1-001461,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+376,2026-12-02,TRD-D1-001603,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+377,2026-12-02,TRD-D1-002440,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+378,2026-12-02,TRD-D1-003543,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+379,2026-12-02,TRD-D1-003545,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+380,2026-12-02,TRD-D1-003679,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+381,2026-12-02,TRD-D1-003993,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+382,2026-12-02,TRD-D1-004062,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+383,2026-12-02,TRD-D1-004082,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+384,2026-12-02,TRD-D1-004450,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+385,2026-12-02,TRD-D1-004836,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+386,2026-12-02,TRD-D1-004839,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+387,2026-12-02,TRD-D1-005065,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+388,2026-12-02,TRD-D1-005463,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+389,2026-12-02,TRD-D1-006340,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+390,2026-12-02,TRD-D1-006388,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+391,2026-12-02,TRD-D1-007191,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+392,2026-12-02,TRD-D1-007347,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+393,2026-12-02,TRD-D1-007933,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+394,2026-12-02,TRD-D1-008010,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+395,2026-12-02,TRD-D1-008421,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+396,2026-12-02,TRD-D1-008733,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+397,2026-12-02,TRD-D1-009756,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+398,2026-12-02,TRD-D1-010326,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+399,2026-12-02,TRD-D1-010484,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+400,2026-12-02,TRD-D1-010530,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+401,2026-12-02,TRD-D1-011170,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+402,2026-12-02,TRD-D1-011221,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+403,2026-12-02,TRD-D1-011777,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+404,2026-12-02,TRD-D1-011923,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+405,2026-12-02,TRD-D1-012057,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+406,2026-12-02,TRD-D1-012182,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+407,2026-12-02,TRD-D1-012613,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+408,2026-12-02,TRD-D1-013168,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+409,2026-12-02,TRD-D1-013249,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+410,2026-12-02,TRD-D1-013686,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+411,2026-12-02,TRD-D1-013820,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+412,2026-12-02,TRD-D1-014591,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+413,2026-12-02,TRD-D1-015142,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+414,2026-12-02,TRD-D1-015282,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+415,2026-12-02,TRD-D1-015730,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+416,2026-12-02,TRD-D1-016098,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+417,2026-12-02,TRD-D1-016149,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+418,2026-12-02,TRD-D1-016454,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+419,2026-12-02,TRD-D1-016660,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+420,2026-12-02,TRD-D1-017086,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+421,2026-12-02,TRD-D1-017870,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+422,2026-12-02,TRD-D1-018355,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+423,2026-12-02,TRD-D1-019227,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+424,2026-12-02,TRD-D1-019719,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+425,2026-12-02,TRD-D1-019894,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+426,2026-12-03,TRD-D2-000018,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+427,2026-12-03,TRD-D2-000310,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+428,2026-12-03,TRD-D2-000581,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+429,2026-12-03,TRD-D2-000878,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+430,2026-12-03,TRD-D2-001103,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+431,2026-12-03,TRD-D2-001152,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+432,2026-12-03,TRD-D2-002346,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+433,2026-12-03,TRD-D2-002730,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+434,2026-12-03,TRD-D2-003367,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+435,2026-12-03,TRD-D2-004339,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+436,2026-12-03,TRD-D2-004665,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+437,2026-12-03,TRD-D2-004709,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+438,2026-12-03,TRD-D2-005007,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+439,2026-12-03,TRD-D2-005270,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+440,2026-12-03,TRD-D2-005277,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+441,2026-12-03,TRD-D2-005441,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+442,2026-12-03,TRD-D2-005870,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+443,2026-12-03,TRD-D2-005951,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+444,2026-12-03,TRD-D2-006298,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+445,2026-12-03,TRD-D2-006476,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+446,2026-12-03,TRD-D2-007223,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+447,2026-12-03,TRD-D2-007592,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+448,2026-12-03,TRD-D2-007747,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+449,2026-12-03,TRD-D2-007945,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+450,2026-12-03,TRD-D2-009393,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+451,2026-12-03,TRD-D2-009768,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+452,2026-12-03,TRD-D2-010278,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+453,2026-12-03,TRD-D2-010943,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+454,2026-12-03,TRD-D2-011018,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+455,2026-12-03,TRD-D2-011093,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+456,2026-12-03,TRD-D2-011101,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+457,2026-12-03,TRD-D2-011154,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+458,2026-12-03,TRD-D2-012238,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+459,2026-12-03,TRD-D2-012250,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+460,2026-12-03,TRD-D2-012271,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+461,2026-12-03,TRD-D2-012873,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+462,2026-12-03,TRD-D2-012974,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+463,2026-12-03,TRD-D2-014079,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+464,2026-12-03,TRD-D2-014858,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+465,2026-12-03,TRD-D2-014975,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+466,2026-12-03,TRD-D2-015415,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+467,2026-12-03,TRD-D2-015592,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+468,2026-12-03,TRD-D2-015615,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+469,2026-12-03,TRD-D2-016337,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+470,2026-12-03,TRD-D2-016348,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+471,2026-12-03,TRD-D2-016440,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+472,2026-12-03,TRD-D2-016639,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+473,2026-12-03,TRD-D2-016698,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+474,2026-12-03,TRD-D2-016761,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+475,2026-12-03,TRD-D2-017056,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+476,2026-12-03,TRD-D2-017061,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+477,2026-12-03,TRD-D2-018695,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+478,2026-12-03,TRD-D2-018757,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+479,2026-12-03,TRD-D2-018880,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+480,2026-12-03,TRD-D2-019092,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+481,2026-12-03,TRD-D2-019206,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+482,2026-12-03,TRD-D2-019480,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
+483,2026-12-03,TRD-D2-019957,Stale PD Rating,0.0,Medium,Credit Risk Team,OPEN
